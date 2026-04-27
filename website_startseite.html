@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Epstein Forum: Chronik, Quellen, erwähnte Personen und sachliche Diskussion zu öffentlich bekannten Informationen." />
+  <title>Epstein Forum – Chronik, Personen & Diskussion</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; line-height: 1.6; color: #1f2937; background: #f3f4f6; }
+    header { background: #111827; color: white; padding: 22px 8%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; position: sticky; top: 0; z-index: 10; }
+    .logo { font-size: 1.35rem; font-weight: 800; letter-spacing: 0.4px; }
+    nav a { color: white; text-decoration: none; margin-left: 18px; font-weight: 600; font-size: 0.95rem; }
+    nav a:hover { color: #fbbf24; }
+    .hero { padding: 90px 8%; background: linear-gradient(rgba(17,24,39,.78), rgba(17,24,39,.78)), url('https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1600&q=80'); background-size: cover; background-position: center; color: white; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 40px; align-items: center; }
+    .hero h1 { font-size: clamp(2.4rem, 6vw, 4.8rem); line-height: 1.05; margin-bottom: 22px; }
+    .hero p { color: #e5e7eb; font-size: 1.1rem; max-width: 680px; margin-bottom: 28px; }
+    .button { display: inline-block; background: #fbbf24; color: #111827; padding: 14px 22px; border-radius: 999px; text-decoration: none; font-weight: 800; transition: 0.2s; border: none; cursor: pointer; }
+    .button:hover { transform: translateY(-2px); box-shadow: 0 12px 24px rgba(0,0,0,0.22); }
+    .info-box { background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.24); padding: 28px; border-radius: 22px; backdrop-filter: blur(10px); }
+    .info-box strong { color: #fbbf24; }
+    section { padding: 72px 8%; }
+    .section-title { font-size: 2.2rem; text-align: center; margin-bottom: 14px; color: #111827; }
+    .section-subtitle { text-align: center; color: #4b5563; max-width: 760px; margin: 0 auto 40px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; }
+    .card { background: white; border-radius: 20px; padding: 26px; box-shadow: 0 10px 28px rgba(17, 24, 39, 0.08); border: 1px solid #e5e7eb; }
+    .card img { width: 100%; height: 170px; object-fit: cover; border-radius: 16px; margin-bottom: 16px; }
+    .card h3 { color: #111827; margin-bottom: 10px; }
+    .tag { display: inline-block; background: #eef2ff; color: #3730a3; padding: 5px 10px; border-radius: 999px; font-size: 0.8rem; font-weight: 700; margin-bottom: 12px; }
+    .ad-slot { margin: 34px auto; max-width: 970px; min-height: 120px; border: 2px dashed #9ca3af; background: #f9fafb; border-radius: 18px; display: grid; place-items: center; text-align: center; color: #6b7280; padding: 24px; }
+    .ad-slot strong { color: #111827; }
+    .timeline { max-width: 920px; margin: auto; display: grid; gap: 18px; }
+    .timeline-item { background: white; border-left: 6px solid #fbbf24; padding: 24px; border-radius: 16px; box-shadow: 0 8px 24px rgba(17, 24, 39, 0.07); }
+    .timeline-item span { font-weight: 800; color: #92400e; }
+    .people-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; }
+    .person { background: white; padding: 20px; border-radius: 18px; border: 1px solid #e5e7eb; }
+    .person img { width: 100%; height: 150px; object-fit: cover; border-radius: 14px; margin-bottom: 14px; filter: grayscale(25%); }
+    .person small { display: block; margin-top: 8px; color: #6b7280; }
+    .newsletter { background: white; max-width: 920px; margin: 35px auto 0; padding: 28px; border-radius: 22px; box-shadow: 0 10px 28px rgba(17,24,39,.08); }
+    .forum { background: #111827; color: white; }
+    .forum .section-title, .forum .section-subtitle { color: white; }
+    .forum-card { background: #1f2937; border: 1px solid #374151; border-radius: 20px; padding: 24px; }
+    .forum-card h3 { color: #fbbf24; }
+    .post-box { margin-top: 30px; background: white; color: #111827; border-radius: 22px; padding: 26px; max-width: 850px; margin-left: auto; margin-right: auto; }
+    input, textarea, select { width: 100%; padding: 13px; margin-top: 8px; margin-bottom: 16px; border: 1px solid #d1d5db; border-radius: 12px; font: inherit; }
+    textarea { min-height: 130px; resize: vertical; }
+    .warning { background: #fff7ed; color: #7c2d12; border: 1px solid #fed7aa; padding: 18px; border-radius: 16px; max-width: 920px; margin: 0 auto 34px; }
+    footer { background: #020617; color: #9ca3af; text-align: center; padding: 28px; }
+    @media (max-width: 720px) { header { justify-content: center; text-align: center; } nav a { display: inline-block; margin: 6px 8px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Epstein Forum</div>
+    <nav>
+      <a href="#chronik">Chronik</a>
+      <a href="#personen">Personen</a>
+      <a href="#quellen">Quellen</a>
+      <a href="#monetarisierung">Monetarisierung</a>
+      <a href="#forum">Forum</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Lesen. Einordnen. Diskutieren.</h1>
+        <p>Ein übersichtliches Forum über die bekannten Ereignisse rund um Jeffrey Epstein, öffentliche Dokumente, erwähnte Personen und offene Fragen.</p>
+        <a class="button" href="#forum">Zum Forum</a>
+      </div>
+      <div class="info-box">
+        <h2>Wichtig</h2>
+        <p><strong>Nur belegte Informationen:</strong> Personen sollen hier nur im Zusammenhang mit öffentlich verfügbaren, seriösen Quellen erwähnt werden. Erwähnung bedeutet nicht automatisch Schuld oder Beteiligung.</p>
+      </div>
+    </section>
+
+    <div class="ad-slot">
+      <p><strong>Werbeplatz 970×120</strong><br>Hier kann später Google AdSense, ein Sponsor-Banner oder Eigenwerbung stehen.</p>
+    </div>
+
+    <section id="chronik">
+      <h2 class="section-title">Chronik der Ereignisse</h2>
+      <p class="section-subtitle">Eine kurze Timeline. Die Inhalte können später mit geprüften Quellen ergänzt werden.</p>
+      <div class="timeline">
+        <div class="timeline-item"><span>2005–2008</span><h3>Ermittlungen und erste Verfahren</h3><p>Hier können belegte Informationen zu frühen Ermittlungen, Anklagen und Vereinbarungen eingetragen werden.</p></div>
+        <div class="timeline-item"><span>2019</span><h3>Neue Anklage und Tod</h3><p>Abschnitt für erneute Festnahme, Anklagepunkte und bekannte Umstände seines Todes.</p></div>
+        <div class="timeline-item"><span>2020–heute</span><h3>Gerichtsverfahren, Dokumente und Veröffentlichungen</h3><p>Hier können neue Gerichtsunterlagen, Zeugenaussagen und bestätigte öffentliche Informationen gesammelt werden.</p></div>
+      </div>
+    </section>
+
+    <section id="personen">
+      <h2 class="section-title">Erwähnte Personen</h2>
+      <p class="section-subtitle">Diese Liste ist als Vorlage gedacht. Trage nur Personen ein, wenn es dafür eine zuverlässige Quelle gibt.</p>
+      <div class="warning"><strong>Hinweis:</strong> Eine Erwähnung in Dokumenten, Medien oder Aussagen ist kein Beweis für strafbares Verhalten. Formuliere neutral und vermeide unbelegte Anschuldigungen.</div>
+      <div class="people-list">
+        <div class="person"><img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=900&q=80" alt="Symbolbild Gericht" /><h3>Jeffrey Epstein</h3><p>Zentrale Person des Falls.</p><small>Status: verstorben / öffentlich dokumentiert</small></div>
+        <div class="person"><img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=900&q=80" alt="Symbolbild Dokumente" /><h3>Ghislaine Maxwell</h3><p>Im Zusammenhang mit dem Fall verurteilt.</p><small>Status: gerichtlich behandelt</small></div>
+        <div class="person"><img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=900&q=80" alt="Symbolbild Zeitung" /><h3>Weitere erwähnte Personen</h3><p>Platzhalter für Namen aus öffentlichen Dokumenten, Medienberichten oder Gerichtsakten.</p><small>Status: Quelle erforderlich</small></div>
+      </div>
+    </section>
+
+    <section id="quellen">
+      <h2 class="section-title">Quellen & Dokumente</h2>
+      <p class="section-subtitle">Hier können Links zu Gerichtsakten, seriösen Medienberichten, offiziellen Dokumenten und Erklärungen gesammelt werden.</p>
+      <div class="grid">
+        <div class="card"><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=900&q=80" alt="Akten und Papier" /><span class="tag">Gerichtsakten</span><h3>Offizielle Dokumente</h3><p>Links zu Gerichtsunterlagen, Urteilen und veröffentlichten Akten.</p></div>
+        <div class="card"><img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80" alt="Nachrichten" /><span class="tag">Medien</span><h3>Berichte</h3><p>Zusammenfassungen von seriösen Nachrichtenseiten mit Datum und Quelle.</p></div>
+        <div class="card"><img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=900&q=80" alt="Archiv" /><span class="tag">Archiv</span><h3>Dokumentenarchiv</h3><p>Eine Sammlung von PDFs, Artikeln und wichtigen Zeitpunkten.</p></div>
+      </div>
+    </section>
+
+    <section id="monetarisierung">
+      <h2 class="section-title">Monetarisierung</h2>
+      <p class="section-subtitle">Bereiche für Werbung, Sponsoren, Newsletter und Unterstützer.</p>
+      <div class="grid">
+        <div class="card"><h3>Google AdSense</h3><p>Bannerplätze für automatische Werbung. Erst beantragen, wenn die Seite eigene Inhalte, Datenschutz und genug Qualität hat.</p></div>
+        <div class="card"><h3>Sponsoren</h3><p>Feste Werbeplätze für passende Sponsoren, z. B. Doku-Kanäle, Buchshops oder Recherche-Projekte.</p></div>
+        <div class="card"><h3>Spenden</h3><p>Ein Unterstützen-Button für freiwillige Spenden über PayPal, Ko-fi oder ähnliche Dienste.</p></div>
+      </div>
+      <div class="newsletter">
+        <h3>Newsletter abonnieren</h3>
+        <p>Baue eine E-Mail-Liste auf, damit Besucher wiederkommen.</p>
+        <input type="email" placeholder="deine@email.de" />
+        <button class="button" onclick="alert('Demo: Newsletter-Anmeldung noch nicht verbunden.')">Abonnieren</button>
+      </div>
+    </section>
+
+    <section id="forum" class="forum">
+      <h2 class="section-title">Diskussionsforum</h2>
+      <p class="section-subtitle">Ein Bereich, in dem Nutzer Fragen stellen, Quellen teilen und sachlich diskutieren können.</p>
+      <div class="grid">
+        <div class="forum-card"><h3>Allgemeine Diskussion</h3><p>Fragen, Meinungen und Austausch zum Gesamtfall.</p></div>
+        <div class="forum-card"><h3>Dokumente & Quellen</h3><p>Neue Veröffentlichungen, Akten, Links und Einordnungen.</p></div>
+        <div class="forum-card"><h3>Personen & Verbindungen</h3><p>Sachliche Diskussion über öffentlich erwähnte Personen und Verbindungen.</p></div>
+      </div>
+      <div class="post-box">
+        <h3>Neuen Beitrag erstellen</h3>
+        <label for="category">Kategorie</label><select id="category"><option>Allgemeine Diskussion</option><option>Dokumente & Quellen</option><option>Personen & Verbindungen</option></select>
+        <label for="title">Titel</label><input id="title" type="text" placeholder="z. B. Neue Dokumente vom Gericht" />
+        <label for="source">Quelle / Link</label><input id="source" type="url" placeholder="https://..." />
+        <label for="message">Beitrag</label><textarea id="message" placeholder="Schreibe sachlich, belege Aussagen und vermeide unbelegte Anschuldigungen."></textarea>
+        <button class="button" onclick="alert('Demo: In einer echten Website würde der Beitrag gespeichert werden.')">Beitrag posten</button>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>© 2026 Epstein Forum – Informations- und Diskussionsplattform. Keine Rechtsberatung.</p></footer>
+</body>
+</html>
